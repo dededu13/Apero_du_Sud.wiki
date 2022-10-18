@@ -1,1 +1,0 @@
-# Specialité Corse
