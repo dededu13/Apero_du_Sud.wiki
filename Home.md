@@ -9,7 +9,7 @@ Ce wiki a été creer a des fins pédagogiques.
 
 * [Boissons](Boissons)
 * [Charcuteries](Charcuteries)
-* [Spécialité Corse](Specialite Corse)
+* [Spécialité Corse](SpecialiteCorse)
 
 
 
