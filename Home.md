@@ -7,7 +7,7 @@ L'Alcool c'est cool
 Ce wiki a été creer a des fins pédagogiques. 
 ## Pages principales
 
-* [Boissons](Boissons)
+* [Boissons](Boisson)
 * [Charcuteries](Charcuteries)
 * [Spécialité Corse](SpecialiteCorse)
 
