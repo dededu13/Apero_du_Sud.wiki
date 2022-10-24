@@ -1,10 +1,10 @@
 
 # Bienvenue sur le wiki Apéro du Sud !
 
-L'Alcool c'est cool
 
+## Wiki des produits essentiels à l'apéro dans le Sud !!
 
-Ce wiki a été creer a des fins pédagogiques. 
+Ce wiki a été crée a des fins pédagogiques. 
 ## Pages principales
 
 * [Boissons](Boissons)
