@@ -1,0 +1,1 @@
+L'apéro dans le Sud s'accompagne toujours d'un peu de saucisson ou de jambon cru, souvent provenant de [[Corse]](
